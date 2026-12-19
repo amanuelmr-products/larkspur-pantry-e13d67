@@ -1,7 +1,7 @@
 {
   "product_id": "larkspur-pantry-e13d67",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "template": "larkspur-pantry",
-  "policy_version": "1",
-  "order_id": "larkspur-order-1"
+  "policy_version": "2",
+  "order_id": "larkspur-change-1"
 }
