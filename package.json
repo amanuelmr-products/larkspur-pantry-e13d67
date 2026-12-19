@@ -1,0 +1,13 @@
+{
+  "name": "larkspur-pantry-e13d67",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node products/larkspur-pantry/main.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}
